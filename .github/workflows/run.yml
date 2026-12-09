@@ -1,0 +1,45 @@
+name: Kleinanzeigen Sniper
+
+on:
+  schedule:
+    - cron: "*/5 * * * *"   # GitHub-Minimum; reale Starts sind oft 3-15 min verspätet
+  workflow_dispatch:
+
+permissions:
+  contents: write            # nötig, um gesehen.json zurückzuschreiben
+
+concurrency:
+  group: sniper
+  cancel-in-progress: false  # nie zwei Runs gleichzeitig -> keine Doppelmeldungen
+
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Abhängigkeiten
+        run: pip install --quiet requests beautifulsoup4 lxml
+
+      - name: Sniper ausführen
+        env:
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          # 0 = ein Scan pro Run. Für schnellere Reaktion z.B. 240 + 45:
+          # der Run pollt dann ~4 min lang alle 45 s (verbraucht viel mehr Actions-Minuten!)
+          LOOP_SECONDS: "0"
+          INTERVAL_SECONDS: "45"
+        run: python sniper.py
+
+      - name: Zustand speichern
+        if: always()
+        run: |
+          git config user.name "sniper-bot"
+          git config user.email "sniper-bot@users.noreply.github.com"
+          git add gesehen.json
+          git diff --cached --quiet || (git commit -m "state [skip ci]" && git push)

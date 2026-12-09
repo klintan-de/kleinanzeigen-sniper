@@ -1,0 +1,121 @@
+{
+  "suchen": [
+    {
+      "name": "RTX 3060 12GB",
+      "url": "https://www.kleinanzeigen.de/s-preis:150:260/rtx-3060/k0",
+      "min_preis": 150,
+      "max_preis": 260,
+      "verkaufswert": 300,
+      "titel_muss": ["3060"],
+      "ausschliessen": ["laptop", "notebook", "suche", "gesucht", "tausch"]
+    },
+    {
+      "name": "RTX 3060 Ti",
+      "url": "https://www.kleinanzeigen.de/s-preis:170:240/rtx-3060-ti/k0",
+      "min_preis": 170,
+      "max_preis": 240,
+      "verkaufswert": 280,
+      "titel_muss": ["3060\\s?ti"],
+      "ausschliessen": ["laptop", "notebook", "suche", "gesucht", "tausch"]
+    },
+    {
+      "name": "RTX 3070",
+      "url": "https://www.kleinanzeigen.de/s-preis:180:260/rtx-3070/k0",
+      "min_preis": 180,
+      "max_preis": 260,
+      "verkaufswert": 300,
+      "titel_muss": ["3070"],
+      "ausschliessen": ["laptop", "notebook", "suche", "gesucht", "tausch"]
+    },
+    {
+      "name": "RX 6700 XT",
+      "url": "https://www.kleinanzeigen.de/s-preis:180:240/rx-6700-xt/k0",
+      "min_preis": 180,
+      "max_preis": 240,
+      "verkaufswert": 280,
+      "titel_muss": ["6700\\s?xt"],
+      "ausschliessen": ["laptop", "notebook", "suche", "gesucht", "tausch"]
+    },
+    {
+      "name": "RX 6600",
+      "url": "https://www.kleinanzeigen.de/s-preis:120:170/rx-6600/k0",
+      "min_preis": 120,
+      "max_preis": 170,
+      "verkaufswert": 200,
+      "titel_muss": ["6600"],
+      "ausschliessen": ["laptop", "notebook", "suche", "gesucht", "tausch"]
+    },
+    {
+      "name": "Ryzen 5 5600",
+      "url": "https://www.kleinanzeigen.de/s-preis:40:90/ryzen-5-5600/k0",
+      "min_preis": 40,
+      "max_preis": 90,
+      "verkaufswert": 110,
+      "titel_muss": ["5600"],
+      "ausschliessen": ["laptop", "notebook", "suche", "gesucht", "tausch"]
+    },
+    {
+      "name": "Ryzen 5 3600",
+      "url": "https://www.kleinanzeigen.de/s-preis:25:60/ryzen-5-3600/k0",
+      "min_preis": 25,
+      "max_preis": 60,
+      "verkaufswert": 75,
+      "titel_muss": ["3600"],
+      "ausschliessen": ["laptop", "notebook", "suche", "gesucht", "tausch"]
+    },
+    {
+      "name": "Intel i5-12400F",
+      "url": "https://www.kleinanzeigen.de/s-preis:50:110/i5-12400f/k0",
+      "min_preis": 50,
+      "max_preis": 110,
+      "verkaufswert": 130,
+      "titel_muss": ["12400"],
+      "ausschliessen": ["laptop", "notebook", "suche", "gesucht", "tausch"]
+    },
+    {
+      "name": "B450 Mainboard",
+      "url": "https://www.kleinanzeigen.de/s-preis:20:60/b450-mainboard/k0",
+      "min_preis": 20,
+      "max_preis": 60,
+      "verkaufswert": 70,
+      "titel_muss": ["b450"],
+      "ausschliessen": ["laptop", "notebook", "suche", "gesucht", "tausch"]
+    },
+    {
+      "name": "DDR4 16GB RAM",
+      "url": "https://www.kleinanzeigen.de/s-preis:12:35/ddr4-16gb/k0",
+      "min_preis": 12,
+      "max_preis": 35,
+      "verkaufswert": 40,
+      "titel_muss": ["16\\s?gb", "ddr4"],
+      "ausschliessen": ["laptop", "notebook", "suche", "gesucht", "tausch", "ddr3"]
+    },
+    {
+      "name": "Gaming-PC bis 400 €",
+      "url": "https://www.kleinanzeigen.de/s-preis:150:400/gaming-pc/k0",
+      "min_preis": 150,
+      "max_preis": 400,
+      "verkaufswert": 450,
+      "titel_muss": ["pc", "rechner"],
+      "ausschliessen": ["laptop", "notebook", "suche", "gesucht", "tausch", "defekt", "bastler"]
+    },
+    {
+      "name": "Gaming-PC RTX 3060",
+      "url": "https://www.kleinanzeigen.de/s-preis:250:400/gaming-pc-rtx-3060/k0",
+      "min_preis": 250,
+      "max_preis": 400,
+      "verkaufswert": 500,
+      "titel_muss": ["3060"],
+      "ausschliessen": ["laptop", "notebook", "suche", "gesucht", "tausch", "defekt", "bastler"]
+    },
+    {
+      "name": "Gaming-PC RTX 3070",
+      "url": "https://www.kleinanzeigen.de/s-preis:300:400/gaming-pc-rtx-3070/k0",
+      "min_preis": 300,
+      "max_preis": 400,
+      "verkaufswert": 550,
+      "titel_muss": ["3070"],
+      "ausschliessen": ["laptop", "notebook", "suche", "gesucht", "tausch", "defekt", "bastler"]
+    }
+  ]
+}
