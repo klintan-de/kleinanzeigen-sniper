@@ -6125,9 +6125,9 @@
   "init:Ryzen 5 5600": 1796834248.9653306
  },
  "stats": {
-  "blockiert": 0,
+  "blockiert": 1,
   "fehler": 0,
-  "runs": 24,
+  "runs": 25,
   "seit": 1798649439.9659398,
   "treffer": 0
  }
